@@ -1,0 +1,13 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Media inputs and outputs
+downloads/
+output_clips/
+
+# Environment variables (if you add API keys later)
+.env
